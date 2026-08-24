@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+  <rect width="1000" height="650" fill="#101a21"/>
+  <rect x="35" y="35" width="930" height="580" rx="18" fill="#182730" stroke="#33444d"/>
+  <circle cx="80" cy="80" r="8" fill="#ff6f61"/>
+  <circle cx="108" cy="80" r="8" fill="#68777f"/>
+  <circle cx="136" cy="80" r="8" fill="#68777f"/>
+  <rect x="70" y="125" width="860" height="2" fill="#33444d"/>
+  <text x="500" y="285" text-anchor="middle" fill="#f5f7f8" font-size="46" font-family="Arial, sans-serif" font-weight="700">PROJECT 02</text>
+  <text x="500" y="335" text-anchor="middle" fill="#a9b3b9" font-size="24" font-family="Arial, sans-serif">Replace with your project screenshot</text>
+  <rect x="380" y="390" width="240" height="4" rx="2" fill="#ff6f61"/>
+</svg>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sulthan Mahmud Arfan — Software Developer Portfolio" />
+  <title>Sulthan Mahmud Arfan | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="cursor-glow"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-mark">A</span>
+      <span>Arfan</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero section" id="home">
+      <div class="hero-socials reveal">
+        <a href="https://github.com/arfan123456" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+        <a href="https://www.linkedin.com/in/alihossen-ali-0104483b4/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+        <a href="mailto:alihossenali26@gmail.com" aria-label="Email">@</a>
+      </div>
+
+      <div class="hero-content">
+        <span class="eyebrow reveal">HELLO.</span>
+        <h1 class="reveal" data-reveal-delay="80">I'm <span>Arfan</span></h1>
+        <h2 class="reveal" data-reveal-delay="140">Software Developer</h2>
+
+        <p class="reveal" data-reveal-delay="200">
+          I build clean, responsive and user-friendly web applications
+          using modern technologies and practical problem-solving.
+        </p>
+
+        <div class="hero-buttons reveal" data-reveal-delay="280">
+          <a href="#projects" class="btn btn-primary">View My Work <span>→</span></a>
+          <a href="assets/Arfan-CV.pdf" class="btn btn-outline" download>Download CV <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap reveal">
+        <div class="hero-ring"></div>
+        <div class="hero-ring ring-two"></div>
+        <img src="assets/arfan.png" alt="Arfan profile photo" class="profile-image" />
+        <span class="decor decor-left">&lt;</span>
+        <span class="decor decor-right">&gt;</span>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll to about">
+        <span></span><span></span>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <span class="eyebrow">ABOUT ME</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+          <div class="about-text">
+            <p class="reveal">
+            I'm a CSE student and aspiring software developer who enjoys
+            turning ideas into useful digital products. I am especially
+            interested in full-stack web development, AI/ML and building
+            practical projects.
+          </p>
+
+          <p class="reveal" data-reveal-delay="90">
+            My goal is to keep learning, write better code, and create
+            software that is simple, reliable and enjoyable to use.
+          </p>
+
+          <div class="stats reveal" data-reveal-delay="170">
+            <div>
+              <strong>10<span>+</span></strong>
+              <small>Projects</small>
+            </div>
+            <div>
+              <strong>5<span>+</span></strong>
+              <small>Technologies</small>
+            </div>
+            <div>
+              <strong>100<span>%</span></strong>
+              <small>Learning Mindset</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="services reveal">
+          <div class="service-card reveal" data-reveal-group="services">
+            <div class="service-icon">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p>Responsive websites and modern web interfaces.</p>
+          </div>
+
+          <div class="service-card reveal" data-reveal-group="services">
+            <div class="service-icon">JS</div>
+            <h3>JavaScript</h3>
+            <p>Interactive applications with clean frontend logic.</p>
+          </div>
+
+          <div class="service-card reveal" data-reveal-group="services">
+            <div class="service-icon">AI</div>
+            <h3>AI / ML</h3>
+            <p>Machine learning experiments and practical research projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="projects section" id="projects">
+      <div class="section-heading project-heading reveal">
+        <div>
+          <span class="eyebrow">PROJECTS</span>
+          <h2>My Projects</h2>
+        </div>
+        <a href="https://github.com/arfan123456" target="_blank" rel="noreferrer" class="btn btn-outline">
+          View GitHub <span>↗</span>
+        </a>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact section" id="contact">
+      <div class="section-heading reveal">
+        <span class="eyebrow">CONTACT</span>
+        <h2>Let's Work Together!</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>
+            Have an idea, project or collaboration in mind?
+            Feel free to contact me.
+          </p>
+
+          <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <div>
+              <small>Email</small>
+              <a href="mailto:alihossenali26@gmail.com">alihossenali26@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">☎</span>
+            <div>
+              <small>Phone</small>
+              <span>+880 1813286945</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">⌖</span>
+            <div>
+              <small>Location</small>
+              <span>Bangladesh</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <input type="text" id="contactName" placeholder="Your Name" autocomplete="name" required />
+            <input type="email" id="contactEmail" placeholder="Your Email" autocomplete="email" required />
+          </div>
+
+          <input type="text" id="contactSubject" placeholder="Subject" required />
+          <textarea id="contactMessage" rows="6" placeholder="Your Message" required></textarea>
+
+          <button type="submit" class="btn btn-primary">
+            Send Message <span>➤</span>
+          </button>
+
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer reveal">
+    <div class="footer-logo">
+      <span class="logo-mark">A</span>
+      <span>Arfan</span>
+    </div>
+
+    <p>© <span id="year"></span> Sulthan Mahmud Arfan. All rights reserved.</p>
+
+    <div class="footer-socials">
+      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="mailto:your.email@example.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
